@@ -125,6 +125,7 @@ poster halls.
 - **BrainHack:** the *NiPreps* TrainTrack, June 11 ([slides](https://www.nipreps.org/presentations/20260611-BrainHack/)), and "BIDS @ BrainHack 2026" ([slides](https://www.nipreps.org/presentations/2026-OHBM-BrainHack-BIDS/)).
 - **Educational courses:** two talks on June 14, "Compute Once, Reuse Forever: Sustainable Science with NiPreps" ([slides](https://www.nipreps.org/presentations/2026-OHBM-OSSIG-Educational/)) and "Using Large Language Models (LLMs) in Neuroimaging Research: LLMs for Coding" ([slides](https://www.nipreps.org/presentations/2026-OHBM-AI-Educational/)).
 - **Recognition:** the OHBM Open Science Award to Chris Markiewicz, *NiPreps* co-founder and Steering Committee member.
+- **Abstract:** Legarreta JH *et al.* NiQuery: Stop searching your neuroimaging datasets. Start testing your hypotheses. [doi:10.5281/zenodo.20817576](https://doi.org/10.5281/zenodo.20817576)
 
 ### 2025, Brisbane
 
