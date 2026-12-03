@@ -8,6 +8,14 @@ permalink: /news.html
 
 # News and Announcements
 
+## NiFreeze receives its first external pull request <span style="color: grey; font-size: 72%; position: relative; right: -10px;"> Nov 27, 2026</span>
+
+NiFreeze —the NiPreps framework for volume-to-volume motion estimation
+and correction across 4D neuroimaging modalities, as well as
+eddy-current distortion estimation in dMRI— has seen a promising sign
+toward broader community involvement by  receiving its first pull
+request from a contributor outside the core team ([PR #775](https://github.com/nipreps/nifreeze/pull/775)).
+
 ## Index of the scientific production of NiPreps <span style="color: grey; font-size: 72%; position: relative; right: -10px;"> Nov 27, 2026</span>
 
 The website now indexes the scientific production of the *NiPreps* community since 2016:
